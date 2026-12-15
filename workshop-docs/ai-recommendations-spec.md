@@ -2,7 +2,7 @@
 
 Add a `GET /recommendations` endpoint to AnyCompanyRead that uses **Amazon Bedrock** (via the Converse API) with **LaunchDarkly AI Configs** for runtime model / prompt switching. The frontend renders a "Recommended for You" section on the catalog page.
 
-📚 **SDK Reference**: [Node.js AI SDK](https://docs.launchdarkly.com/sdk/ai/node-js) · [AI Configs overview](https://docs.launchdarkly.com/home/ai-configs) · [Bedrock Converse API](https://docs.aws.amazon.com/bedrock/latest/userguide/conversation-inference.html)
+📚 **SDK Reference**: [Node.js AI SDK](https://launchdarkly.com/docs/sdk/ai/node-js?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aws_sdlc_workshop) · [AI Configs overview](https://launchdarkly.com/docs/home/agentcontrol?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aws_sdlc_workshop) · [Bedrock Converse API](https://docs.aws.amazon.com/bedrock/latest/userguide/conversation-inference.html)
 
 ## Functional Requirements
 

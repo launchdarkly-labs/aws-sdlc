@@ -17,7 +17,7 @@ LaunchDarkly lets you change models, prompts, and features at runtime — no red
 
 In this workshop you use **AI Configs** to control the recommendations model and **Feature Flags** for progressive UI delivery.
 
-[AI Configs docs](https://docs.launchdarkly.com/home/ai-configs) · [Agent skills](https://skills.sh/launchdarkly/agent-skills)
+[AI Configs docs](https://launchdarkly.com/docs/home/agentcontrol?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aws_sdlc_workshop) · [Agent skills](https://skills.sh/launchdarkly/agent-skills)
 
 ---
 
@@ -25,8 +25,8 @@ In this workshop you use **AI Configs** to control the recommendations model and
 
 ### LaunchDarkly Account Setup
 
-1. **Create a LaunchDarkly account** at https://launchdarkly.com/start-trial (verify your email)
-2. **Get your API Token** ([docs](https://docs.launchdarkly.com/home/account/api))
+1. **Create a LaunchDarkly account** at https://launchdarkly.com/start-trial?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aws_sdlc_workshop (verify your email)
+2. **Get your API Token** ([docs](https://launchdarkly.com/docs/home/account/api?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aws_sdlc_workshop))
    - Account Settings → Authorization → Create token
    - Format: `api-xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx`
    - Save it — you'll use it from Kiro CLI during Inception
@@ -87,7 +87,7 @@ This loads that skill's playbook for the rest of the chat without permanently in
 
 Before workflow planning, add LaunchDarkly-powered AI recommendations to the feature set. AI Configs let you change models and prompts at runtime — no redeployment.
 
-[AI Configs quickstart](https://docs.launchdarkly.com/home/ai-configs/quickstart) · [Best practices](https://docs.launchdarkly.com/guides/ai-configs/best-practices)
+[AI Configs quickstart](https://launchdarkly.com/docs/home/agentcontrol/quickstart?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aws_sdlc_workshop) · [Best practices](https://launchdarkly.com/docs/guides/agentcontrol/best-practices?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aws_sdlc_workshop)
 
 #### Step 1 — Create the LaunchDarkly project
 
@@ -97,7 +97,7 @@ Pick one path:
 - **Kiro + MCP:** "Create a LaunchDarkly project called `anycompanyread` and return the production SDK key."
 - **Kiro + skill on demand:** `/context add https://skills.sh/launchdarkly/agent-skills/aiconfig-projects` → "Create project `anycompanyread` and give me the production SDK key."
 
-#### Step 2 — Create the AI Config ([docs](https://docs.launchdarkly.com/home/ai-configs))
+#### Step 2 — Create the AI Config ([docs](https://launchdarkly.com/docs/home/agentcontrol?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aws_sdlc_workshop))
 
 | Field | Value |
 |---|---|
@@ -170,7 +170,7 @@ The deploy step in the workshop will then bring up the Lambda with the right IAM
 
 This is where LaunchDarkly shines — **change AI behavior instantly without redeploying.**
 
-[AI Config targeting docs](https://docs.launchdarkly.com/home/ai-configs/target)
+[AI Config targeting docs](https://launchdarkly.com/docs/home/agentcontrol/target?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aws_sdlc_workshop)
 
 **Test `safe-sonnet`** (default):
 
@@ -192,7 +192,7 @@ Open the AI Config dashboard to see the latency, token, and cost metrics that `t
 
 Feature flags decouple **deployment from release** — deploy code anytime, release features when ready.
 
-[Feature Flags overview](https://docs.launchdarkly.com/home/flags)
+[Feature Flags overview](https://launchdarkly.com/docs/home/flags/create?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aws_sdlc_workshop)
 
 #### Step 1 — Create the flag
 
@@ -211,7 +211,7 @@ in <LDProvider>. Use the flag `new-book-card-design` to switch the
 book card component between the existing design and a new variant.
 ```
 
-Reference: [React SDK docs](https://docs.launchdarkly.com/sdk/client-side/react/react-web). See `examples/frontend-flags.tsx` for a minimal pattern.
+Reference: [React SDK docs](https://launchdarkly.com/docs/sdk/client-side/react/react-web?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aws_sdlc_workshop). See `examples/frontend-flags.tsx` for a minimal pattern.
 
 #### Step 3 — Test the flag
 
@@ -229,4 +229,4 @@ Refresh the app — you'll randomly get the old or new design. Toggle to 100% ON
 - **Target specific users** — beta testers, premium users, internal teams
 - **Kill switch** for any feature
 
-[Flag best practices](https://docs.launchdarkly.com/guides/flags/best-practices)
+[Flag best practices](https://launchdarkly.com/docs/guides/flags?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aws_sdlc_workshop)
