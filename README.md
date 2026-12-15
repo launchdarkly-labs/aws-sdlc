@@ -159,6 +159,6 @@ iCode-main/                          # Reference snapshot of the workshop projec
 - [AWS AI-DLC Workshop](https://catalog.workshops.aws/ai-driven-development-lifecycle)
 - [LaunchDarkly Agent Skills (Kiro-compatible via /context add)](https://skills.sh/launchdarkly/agent-skills)
 - [LaunchDarkly MCP Server](https://github.com/launchdarkly/mcp-server)
-- [LaunchDarkly AI Configs Docs](https://docs.launchdarkly.com/home/ai-configs)
-- [LaunchDarkly Free Trial](https://launchdarkly.com/start-trial/)
+- [LaunchDarkly AI Configs Docs](https://launchdarkly.com/docs/home/agentcontrol?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aws_sdlc_workshop)
+- [LaunchDarkly Free Trial](https://launchdarkly.com/start-trial/?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aws_sdlc_workshop)
 - [Kiro CLI Docs](https://kiro.dev/docs/cli/)
